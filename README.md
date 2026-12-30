@@ -189,15 +189,17 @@ brasileirao-analytics/
 │
 ├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
-**Descrição dos diretórios:**
+**Descrição dos diretórios e arquivos:**
 
 - `data/raw/`: destinado ao armazenamento local dos arquivos originais da base de dados.
 - `data/processed/`: destinado aos dados resultantes de etapas de processamento.
 - `notebooks/`: contém os notebooks utilizados no desenvolvimento das análises.
 - `src/`: reservado para módulos e códigos reutilizáveis do projeto.
+- `requirements.txt`: lista as dependências necessárias para executar o projeto.
 - `LICENSE`: licença do código desenvolvido.
 
 Os arquivos CSV originais não fazem parte dos arquivos versionados no GitHub.
