@@ -1,4 +1,4 @@
-# Brasileirão Analytics ⚽📊
+# Brasileirão Analytics
 
 Projeto de análise exploratória de dados do Campeonato Brasileiro de Futebol, desenvolvido com Python, Pandas, NumPy e Matplotlib.
 
