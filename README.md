@@ -207,7 +207,7 @@ Os arquivos CSV originais não fazem parte dos arquivos versionados no GitHub.
 ### 1. Clonar o repositório
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/LuizFernand018/brasileirao-analytics.git
 ```
 
 Entre no diretório:
@@ -253,7 +253,7 @@ No Windows PowerShell, ative o ambiente:
 ### 4. Instalar as dependências
 
 ```bash
-pip install pandas numpy matplotlib jupyter
+pip install -r requirements.txt
 ```
 
 ### 5. Executar o notebook
