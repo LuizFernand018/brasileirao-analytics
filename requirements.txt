@@ -1,0 +1,7 @@
+Dependências do projeto Brasileirão Analytics
+
+pandas 
+numpy
+matplotlib
+notebook
+ipykernel
